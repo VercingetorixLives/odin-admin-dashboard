@@ -1,0 +1,93 @@
+@font-face {
+    font-family: 'Norse';
+    font-weight: normal;
+    font-style: normal;
+    src: url("./assets/Norse.otf") format('opentype');
+}
+
+body {
+    display: grid;
+    font-family: 'Norse', sans-serif;
+    grid-template-columns: 24vw 72vw;
+    grid-template-rows: 24vh 72vh;
+}
+.sidebar {
+    background-color: lightblue;
+    grid-row-start: 1;
+    grid-row-end: -1;
+    font-size: 48px;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 2fr 1fr 4fr;
+    padding: 16px;
+    font-weight: 600;
+}
+.sidebar img {
+    display: inline;
+    width: 24px;
+    height: 24px;
+    margin: 0 16px 0 0;
+}
+.main {
+    background-color: lightgrey;
+    display: grid;
+    grid-template-columns: 4fr 1fr;
+    padding: 16px;
+}
+.projects {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 3fr 3fr 3fr;
+    gap: 16px;
+    width: 100%;
+    font-size: 150%;
+    font-weight: 600;
+}
+.card {
+    background-color: white;
+    box-shadow: 1 1 black;
+    margin: 16px
+    height: 40px;
+    width: 100%;
+    border-radius: 5px;
+    position: relative;
+}
+.card * {
+    margin: 16px 32px;
+}
+.card::before {
+    position: absolute;
+    display: block;
+    right: card;
+    content: "";
+    border-radius: 5px 0 0 5px;
+    background-color: orange;
+    width: 5%;
+    height: 100%;
+}
+p {
+    font-size: 50%;
+}
+img {
+    width: 1em;
+    height: 1em;
+}
+.ann {
+    display: grid;
+    grid-template-rows: 1 fr 1fr;
+    grid-template-columns: 1fr;
+    padding: 16px;
+    font-size: 2rem;
+}
+.sep {
+    display: grid;
+    padding: 16px;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 5fr;
+}
+.header {
+    background-color: white;
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    grid-template-columns: 1fr;
+}
